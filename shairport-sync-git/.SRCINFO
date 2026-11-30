@@ -1,6 +1,6 @@
 pkgbase = shairport-sync-git
 	pkgdesc = AirPlay 2 audio player with multi-room playback
-	pkgver = 5.7.dev.r125.g6eb119a6
+	pkgver = 5.7.dev.r133.g6f16b5d8
 	pkgrel = 1
 	url = https://github.com/mikebrady/shairport-sync
 	arch = i686
